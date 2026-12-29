@@ -9,8 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- CI workflow running lint, format check, and tests on pushes to `main` and
-  pull requests.
+- CI workflow running lint, format check, tests, and a Docker image build on
+  pushes to `main` and pull requests.
+- Multi-stage `Dockerfile`, `.dockerignore`, and hardened `compose.yaml`
+  (non-root user, read-only root filesystem, localhost-only port binding, and
+  built-in healthcheck).
 - Package metadata: description, keywords, classifiers, and project URLs.
 - `__version__` export in `access_control_analyzer`.
 - This changelog.

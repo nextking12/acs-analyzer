@@ -1,0 +1,11 @@
+services:
+  acs-analyzer:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped

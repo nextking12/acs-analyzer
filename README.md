@@ -50,6 +50,26 @@ Open the local URL shown in the terminal. Choose **Use sample data** to run the
 built-in synthetic demo without uploading a file, or upload your own cardholder
 CSV. The sample file also lives at `sample_data/sample_cardholders.csv`.
 
+### Run with Docker
+
+You can also run the application in a container without installing Python or
+`uv` locally:
+
+```bash
+docker compose up --build
+```
+
+Or build and run directly with Docker:
+
+```bash
+docker build -t acs-analyzer .
+docker run --rm -p 127.0.0.1:8501:8501 --read-only --tmpfs /tmp acs-analyzer
+```
+
+Then open [http://localhost:8501](http://localhost:8501). The container runs as
+a non-root user, binds only to `127.0.0.1` by default, and includes a built-in
+healthcheck.
+
 ## Audit Rules
 
 The analyzer currently reports:
