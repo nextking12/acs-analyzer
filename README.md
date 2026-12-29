@@ -16,6 +16,17 @@ printable executive HTML report.
 This analyzer is the first product in a planned Engineering Toolkit for
 physical security professionals.
 
+## Preview
+
+![Access Control Data Analyzer dashboard](assets/dashboard.png)
+
+<details>
+<summary>Executive HTML report preview</summary>
+
+![Executive audit report](assets/executive-report.png)
+
+</details>
+
 ## Requirements
 
 - Python 3.13 or later
